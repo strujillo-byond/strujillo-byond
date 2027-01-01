@@ -122,7 +122,7 @@
 ## 💭 Dev Quote of the Day
 
 <!--START_SECTION:quote-->
-> "Simplicity is the soul of efficiency." — Austin Freeman
+> "Talk is cheap. Show me the code." — Linus Torvalds
 <!--END_SECTION:quote-->
 
 ## 📫 Reach me
